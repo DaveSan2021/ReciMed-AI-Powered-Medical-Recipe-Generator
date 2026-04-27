@@ -1,0 +1,272 @@
+@import "tailwindcss";
+
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: #2d5016;
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root-container {
+  display: flex;
+  flex: 1;
+  align-items: center;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+a {
+  font-weight: 500;
+  color: #4ade80;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #22c55e;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  color:rgb(41, 171, 93);
+}
+
+h2 {
+  color:rgb(41, 171, 93);
+  font-weight: 600;
+}
+
+h3 {
+  color:rgb(41, 171, 93);
+  font-weight: 600;
+}
+
+h4 {
+  color:rgb(41, 171, 93);
+  font-weight: 600;
+}
+
+/* Markdown content styling */
+.markdownContent {
+  background-color: #23272a;
+  color: #6ee7b7;
+  border: 1px solid #dcfce7;
+  border-radius: 8px;
+  padding: 1.5em;
+  font-family: 'Courier New', monospace;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  width: 100%;
+  max-width: 100%;
+  text-align: left;
+  line-height: 1.6;
+  font-size: 1.2em;
+  box-sizing: border-box;
+}
+
+.markdownContent h1,
+.markdownContent h2,
+.markdownContent h3,
+.markdownContent h4 {
+  color: #4ade80;
+  border-bottom: 1px solid #4ade80;
+  padding-bottom: 0.5em;
+  margin-bottom: 1em;
+}
+
+.markdownContent strong {
+  color: #22c55e;
+}
+
+.markdownContent em {
+  color: #16a34a;
+}
+
+.markdownContent code {
+  background-color: #2d3238;
+  color: #6ee7b7;
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  border: 1px solid #4ade80;
+}
+
+.markdownContent pre {
+  background-color: #2d3238;
+  color: #6ee7b7;
+  padding: 1em;
+  border-radius: 6px;
+  border: 1px solid #4ade80;
+  overflow-x: auto;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #22c55e;
+  color: white;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+button:hover {
+  background-color: #16a34a;
+  border-color: #15803d;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto #22c55e;
+}
+
+/* Standardized button classes */
+.acceptButton {
+  background-color: #22c55e !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 0.6em 1.2em !important;
+  font-size: 1em !important;
+  font-weight: 500 !important;
+  cursor: pointer !important;
+  transition: all 0.25s !important;
+}
+
+.acceptButton:hover {
+  background-color: #16a34a !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3) !important;
+}
+
+.acceptButton:disabled {
+  background-color: #9ca3af !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* Improved Ant Design AutoComplete dropdown styles */
+.ant-select-dropdown {
+  background: #fff !important;
+  color: #2d5016 !important;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.18);
+  border-radius: 10px;
+  border: 1.5px solid #e0e0e0;
+  font-size: 1.08em;
+  padding: 0.5em 0;
+}
+
+.ant-select-item {
+  background: #fff !important;
+  color: #2d5016 !important;
+  padding: 12px 20px;
+  border-radius: 6px;
+  margin: 2px 8px;
+  font-size: 1.08em;
+  transition: background 0.18s, color 0.18s;
+}
+
+.ant-select-item-option-active,
+.ant-select-item-option-selected {
+  background: #dcfce7 !important;
+  color: #166534 !important;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.ant-select-item-option-selected {
+  border: 1.5px solid #22c55e !important;
+}
+
+.ant-select-item-option {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.ant-select-item-option:last-child {
+  border-bottom: none;
+}
+
+/* Dark mode support - keeping green theme */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #dcfce7;
+    background-color: #064e3b;
+  }
+  a:hover {
+    color: #4ade80;
+  }
+  button {
+    background-color: #22c55e;
+  }
+  .ant-select-dropdown {
+    background: #064e3b !important;
+    color: #dcfce7 !important;
+    border: 1.5px solid #065f46;
+  }
+  .ant-select-item {
+    background: #064e3b !important;
+    color: #dcfce7 !important;
+  }
+  .ant-select-item-option-active,
+  .ant-select-item-option-selected {
+    background: #065f46 !important;
+    color: #4ade80 !important;
+    border-radius: 6px;
+    font-weight: 600;
+  }
+  .ant-select-item-option-selected {
+    border: 1.5px solid #4ade80 !important;
+  }
+  .ant-select-item-option {
+    border-bottom: 1px solid #065f46;
+  }
+}
+
+/* Custom green theme for Ant Design Spin component */
+.ant-spin-dot-item {
+  background-color: #22c55e !important;
+}
+
+.ant-spin-text {
+  color: #166534 !important;
+}
+
+.ant-spin-spinning {
+  color: #22c55e !important;
+}
+
+/* Override Ant Design Spin colors to use green theme */
+.ant-spin .ant-spin-dot {
+  color: #22c55e !important;
+}
+
+.ant-spin .ant-spin-dot-item {
+  background-color: #22c55e !important;
+}
+
+.ant-spin .ant-spin-text {
+  color: #166534 !important;
+}

@@ -1,0 +1,11 @@
+{
+  "foundryUrl": "https://healthcareproject2025.usw-22.palantirfoundry.com",
+  "site": {
+    "application": "ri.third-party-applications.main.application.89961aa9-e121-4a19-a5d3-18699d1271c2",
+    "directory": "./dist",
+    "autoVersion": {
+      "type": "git-describe",
+      "tagPrefix": ""
+    }
+  }
+}
